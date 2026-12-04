@@ -10,7 +10,7 @@
 "SUPER+n" = "spawn,nautilus"
 "ALT+CTRL+h" = "spawn_shell,cliphist list | rofi -dmenu | cliphist decode | wl-copy -n"
 "SUPER+SHIFT+x" = "spawn,browser-selector.sh"
-"SUPER+SHIFT+g" = "spawn,geary"
+"SUPER+SHIFT+g" = "spawn,evolution"
 
 # Utilities & Tools
 "Print" = "spawn_shell,screenshot.sh region"

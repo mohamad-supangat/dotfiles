@@ -1,9 +1,9 @@
 # --- Key Bindings ---
 [bind.default]
 # Applications & Custom Commands
-"CTRL+ALT+t" = "spawn,foot"
-"SUPER+Return" = "spawn,~/.scripts/tmux_session.sh foot"
-"SUPER+SHIFT+Return" = "spawn,~/.scripts/rofi-tmuxp.sh foot"
+"CTRL+ALT+t" = "spawn,footclient"
+"SUPER+Return" = "spawn,~/.scripts/tmux_session.sh footclient"
+"SUPER+SHIFT+Return" = "spawn,~/.scripts/rofi-tmuxp.sh footclient"
 
 "SUPER+r" = "spawn,rofi -modi run -show run"
 "SUPER+space" = "spawn,rofi -modi drun -show drun"

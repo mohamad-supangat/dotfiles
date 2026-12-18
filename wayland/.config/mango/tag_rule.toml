@@ -48,3 +48,9 @@ is_floating = 1
 [[rule.window_rule]]
 app_id = "org.gnome.Evolution"
 is_floating = 1
+
+
+[[rule.window_rule]]
+app_id = "scrcpy"
+is_floating = 1
+tags = 0

@@ -130,6 +130,7 @@ if test -d "/home/deve/.phpenv"
 end
 set -gx PATH $HOME/bin $PATH
 
-
 # Added by Antigravity CLI installer
 set -gx PATH "/home/deve/.local/bin" $PATH
+
+set --export RIPGREP_CONFIG_PATH "$HOME/.ripgreprc"
